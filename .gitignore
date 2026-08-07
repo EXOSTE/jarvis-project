@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Données et journaux générés à l'exécution
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Systèmes de fichiers
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+.vscode/
+.idea/

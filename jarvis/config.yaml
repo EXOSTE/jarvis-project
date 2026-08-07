@@ -1,0 +1,16 @@
+claude:
+  model: llama-3.3-70b-versatile
+  max_tokens: 200
+
+voice:
+  hotkey: "p"
+  tts_voice: fr-FR-HenriNeural
+  language: fr
+  # Nom (partiel) du microphone à utiliser, null = défaut système
+  # Exemples: "Intel" pour le micro intégré, "Jabra" pour le casque
+  # Lance: python -c "import sounddevice as sd; [print(i,d['name']) for i,d in enumerate(sd.query_devices()) if d['max_input_channels']>0]"
+  device_name: "Intel"
+
+memory:
+  db_path: jarvis_memory.db
+  context_messages: 20

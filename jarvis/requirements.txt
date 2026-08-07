@@ -1,0 +1,14 @@
+openai
+openai-whisper
+keyboard
+pyaudio
+edge-tts
+pygame
+customtkinter
+pystray
+Pillow
+python-dotenv
+pyyaml
+numpy
+pytest
+pytest-asyncio
